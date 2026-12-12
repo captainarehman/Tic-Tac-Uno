@@ -1,3 +1,10 @@
 [gd_scene format=3 uid="uid://cck7h48uou84v"]
 
+[ext_resource type="Script" uid="uid://d3587dryk5v4d" path="res://Scripts/main_game.gd" id="1_pu3va"]
+[ext_resource type="PackedScene" uid="uid://csiycg4360bxr" path="res://Scenes/temp_board.tscn" id="2_0e3vx"]
+
 [node name="Main Game" type="Node2D" unique_id=1895213875]
+script = ExtResource("1_pu3va")
+
+[node name="Board" parent="." unique_id=374832922 instance=ExtResource("2_0e3vx")]
+position = Vector2(124, 124)
