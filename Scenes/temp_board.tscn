@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://csiycg4360bxr"]
+
+[ext_resource type="Texture2D" uid="uid://b84kypbx8huhn" path="res://Assets/TempBoard.png" id="1_fepof"]
+
+[node name="Sprite2D" type="Sprite2D" unique_id=374832922]
+texture = ExtResource("1_fepof")
