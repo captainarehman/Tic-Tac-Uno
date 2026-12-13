@@ -2,9 +2,13 @@
 
 [ext_resource type="Script" uid="uid://d3587dryk5v4d" path="res://Scripts/main_game.gd" id="1_pu3va"]
 [ext_resource type="PackedScene" uid="uid://csiycg4360bxr" path="res://Scenes/temp_board.tscn" id="2_0e3vx"]
+[ext_resource type="PackedScene" uid="uid://dxbtvrbkfkdlf" path="res://Scenes/temp_o.tscn" id="2_6j5ir"]
+[ext_resource type="PackedScene" uid="uid://kffr3hqng3tx" path="res://Scenes/temp_x.tscn" id="3_0e3vx"]
 
 [node name="Main Game" type="Node2D" unique_id=1895213875]
 script = ExtResource("1_pu3va")
+O_Marker = ExtResource("2_6j5ir")
+X_Marker = ExtResource("3_0e3vx")
 
 [node name="Board" parent="." unique_id=374832922 instance=ExtResource("2_0e3vx")]
 position = Vector2(124, 124)

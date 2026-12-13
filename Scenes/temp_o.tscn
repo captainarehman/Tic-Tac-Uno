@@ -3,4 +3,5 @@
 [ext_resource type="Texture2D" uid="uid://bx85jx5fgvnhu" path="res://Assets/TempO.png" id="1_lq5v0"]
 
 [node name="TempO" type="Sprite2D" unique_id=665841485]
+scale = Vector2(0.2, 0.2)
 texture = ExtResource("1_lq5v0")
