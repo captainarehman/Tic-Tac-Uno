@@ -1,5 +1,7 @@
 #Declarations
 extends Node2D
+@export var O_Marker : PackedScene
+@export var X_Marker : PackedScene
 
 #Variables
 #p.s I won't define most variables since they're pretty defined
@@ -22,6 +24,9 @@ func _input(event):
 					#with diff values LMAOOOOO T~T
 					if grid_data[grid_pos.y][grid_pos.x] == 0:
 						grid_data[grid_pos.y][grid_pos.x] = player
+						#I Honestly dk how ts works, claude gave me T-T
+						#pretty sure this much assistance works though.
+						create_marker(player, $Board.to_global(Vector2(grid_pos - Vector2i.ONE) * grid_size))
 						player *= -1
 						print(grid_data)
 
@@ -48,3 +53,15 @@ func new_game():
 	#Player value
 	player = 1
 	
+
+func create_marker(player, position):
+	#places the marker at the player's place. (idk how will I do but def will)
+	if player == 1:
+		var X = X_Marker.instantiate()
+		X.global_position = position
+		add_child(X)
+	else:
+		var O = O_Marker.instantiate()
+		O.global_position = position
+		add_child(O)
+		
